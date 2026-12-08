@@ -1,0 +1,13 @@
+العنصر	الدور ديالو
+Sanctum	Authentication ديال API Tokens
+HasApiTokens	كيعطي Model إمكانية إنشاء Tokens
+Utilisateur	Model ديال المستخدمين
+auth.php	كيعلم Laravel كيفاش يلقى المستخدم
+Guard	طريقة التحقق من هوية المستخدم
+Provider	مصدر معلومات المستخدم
+personal_access_tokens	تخزين معلومات Tokens
+migrate	تنفيذ تغييرات قاعدة البيانات
+optimize:clear	مسح Cache ديال Laravel
+
+
+to present: bootstrap/app.php     checkrolemiddleware    model, controller, route      config/auth.php 
